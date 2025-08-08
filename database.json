@@ -1,0 +1,104 @@
+{
+  "users": {
+    "7717685205": {
+      "balance": 1900,
+      "transactions": [
+        {
+          "date": "2025-07-31T13:34:15.054Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Gagal",
+          "method": "Saldo",
+          "sn": "N/A"
+        },
+        {
+          "date": "2025-07-31T13:37:44.099Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        },
+        {
+          "date": "2025-07-31T13:45:18.898Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        }
+      ],
+      "username": "BagasCM"
+    },
+    "6892642933": {
+      "username": "usersukatt",
+      "balance": 0,
+      "transactions": []
+    },
+    "5761900633": {
+      "balance": 400,
+      "transactions": [
+        {
+          "date": "2025-07-31T14:45:01.212Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Berhasil",
+          "method": "QRIS",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        },
+        {
+          "date": "2025-07-31T15:27:19.741Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        },
+        {
+          "date": "2025-07-31T15:32:49.120Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        },
+        {
+          "date": "2025-07-31T16:27:12.236Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "profit": 94,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "DNID BAGXX CHOXXXX AMIX"
+        },
+        {
+          "date": "2025-07-31T16:33:12.049Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "status": "Gagal",
+          "method": "Saldo",
+          "sn": "N/A"
+        },
+        {
+          "date": "2025-08-01T15:29:04.493Z",
+          "product": "Cek Nama Pengguna DANA",
+          "price": 100,
+          "profit": 94,
+          "status": "Berhasil",
+          "method": "Saldo",
+          "sn": "BAGXX CHOXXXX AMIX"
+        }
+      ],
+      "username": "Saporocodes"
+    }
+  },
+  "admins": [
+    "7717685205"
+  ],
+  "groups": {
+    "-1002809723683": {
+      "welcomeMessageEnabled": true,
+      "welcomeMessage": "Halo @{username}, Selamat Bergabung Di {groupname}\n\n\nadmin : @BagasCM\nweb : https://semarzone.biz.id"
+    }
+  }
+}
